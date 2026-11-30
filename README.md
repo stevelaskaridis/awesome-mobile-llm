@@ -34,6 +34,7 @@ The following table shows small models designed for on-device deployments, prima
 | Name   | Year | Sizes               | Primary Group/Affiliation                               | Publication                                 | Code Repository                                  | HF Repository                                             |
 | ---    | --- | ---                | ---                                             | ---                                           | ---                                              | ---                                                       |
 | **2026** | | | | | | |
+| Triolet | 2026 | 1.7B (ternary, 1.58-bit) | LISN, Université Paris-Saclay | [website](https://triolet.pages.lisn.upsaclay.fr/triolet-en.html) | - | [huggingface](https://huggingface.co/Zual/Triolet-1.7B) |
 | LFM3 | 2026 | 1.7B (base/text), 2B (vision, audio, omni, decision) | Liquid AI | [blog](https://www.liquid.ai/blog/lfm3) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm3) |
 | MobileMoE | 2026 | 0.3B, 0.5B, 0.9B active (1.3B, 2.8B, 5.3B total) | Meta AI | [paper](https://arxiv.org/abs/2605.27358) | - | - |
 | Gemma 4 | 2026 | E2B, E4B, 26B | Google DeepMind | [website](https://deepmind.google/models/gemma/gemma-4/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/collections/google/gemma-4) |
