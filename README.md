@@ -2,7 +2,7 @@
 
 > A curated list of LLMs and related studies targeted at mobile and embedded hardware
 
-Last update: 27th October 2026
+Last update: 1st December 2026
 
 If your publication/work is not included - and you think it should - please open an issue or reach out directly to [@stevelaskaridis](https://github.com/stevelaskaridis).
 
@@ -34,6 +34,7 @@ The following table shows small models designed for on-device deployments, prima
 | Name   | Year | Sizes               | Primary Group/Affiliation                               | Publication                                 | Code Repository                                  | HF Repository                                             |
 | ---    | --- | ---                | ---                                             | ---                                           | ---                                              | ---                                                       |
 | **2026** | | | | | | |
+| Olmicro | 2026 | 275M, 450M, 810M, 1.4B, 2.7B | AllenAI | [paper](https://allenai.org/papers/olmicro), [blog](https://huggingface.co/blog/allenai/olmicro) | [code](https://github.com/allenai/olmicro) | [huggingface](https://huggingface.co/collections/allenai/olmicro) |
 | LFM3 | 2026 | 1.7B (base/text), 2B (vision, audio, omni, decision) | Liquid AI | [blog](https://www.liquid.ai/blog/lfm3) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm3) |
 | MobileMoE | 2026 | 0.3B, 0.5B, 0.9B active (1.3B, 2.8B, 5.3B total) | Meta AI | [paper](https://arxiv.org/abs/2605.27358) | - | - |
 | Gemma 4 | 2026 | E2B, E4B, 26B | Google DeepMind | [website](https://deepmind.google/models/gemma/gemma-4/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/collections/google/gemma-4) |
