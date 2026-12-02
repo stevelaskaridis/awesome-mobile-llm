@@ -679,14 +679,23 @@ This section includes paper that are mobile-related, but not necessarily run on 
 
 ## Related Organized Workshops
 
+* [SLM-Agents @ NeurIPS'26](https://slmw2026.github.io/): 1st Workshop on SLMs for Agentic Systems
+* [Resource-Aware Agentic AI @ NeurIPS'26](https://resource-aware-workshop.github.io/): Workshop on Resource-Aware Agentic AI
+* [CoDA @ NeurIPS'26](https://coda-neurips2026.github.io/): Closed-Loop Co-Design for Efficient Agentic AI
 * [On-Device Intelligence @ NeurIPS'26](https://odi2026.github.io/): Foundation Models under Real-World Constraints
+* [AdaptFM @ ICML'26](https://adaptfm.gitlab.io/): Resource-Adaptive Foundation Model Inference
+* [ECV @ CVPR'26](https://ecv-workshop.github.io/): 9th Workshop on Efficient Deep Learning for Computer Vision
 * [EDGE @ CVPR'26](https://cvpr26-edge.github.io/): Efficient and On-Device Generation
+* [Efficient Reasoning @ NeurIPS'25](https://efficient-reasoning.github.io/): 1st Workshop on Efficient Reasoning
 * [EdgeFM @ MobiCom'25](https://edgefm.github.io/2025/index.html): Edge and Mobile Foundation Models
+* [Binary Networks @ ICCV'25](https://binarynetworks.io/): Binary and Extreme Quantization for Computer Vision
 * [TTODLer-FM @ ICML'25](https://ttodlerfm.gitlab.io/): Tiny Titans: The next wave of On-Device Learning for Foundational Models (TTODLer-FM)
 * [ES-FoMO @ ICML'25](https://es-fomo.com/): Efficient Systems for Foundation Models
-* [Binary Networks @ ICCV'25](https://binarynetworks.io/): Binary and Extreme Quantization for Computer Vision
+* [EDGE @ CVPR'25](https://cvpr25-edge.github.io/): 2nd Workshop on Efficient and On-Device Generation
 * [SLLM @ ICLR'25](https://sites.google.com/view/sllm-iclr-2025): Workshop on Sparsity in LLMs: Deep Dive into Mixture of Experts, Quantization, Hardware, and Inference
 * [MCDC @ ICLR'25](https://sites.google.com/view/mcdc2025/): Workshop on Modularity for Collaborative, Decentralized, and Continual Deep Learning
+* [SCOPE @ ICLR'25](https://scope-workshop.github.io/): Scalable Optimization for Efficient and Adaptive Foundation Models
+* [ENLSP-IV @ NeurIPS'24](https://neurips2024-enlsp.github.io/): 4th Workshop on Efficient Natural Language and Speech Processing
 * [Adaptive Foundation Models @ NeurIPS'24](https://adaptive-foundation-models.org/)
 
 ## Related Awesome Repositories
