@@ -29,7 +29,7 @@ Let's try to make this list as useful as possible to researchers, engineers and 
 
 ## Mobile-First LLMs
 
-The following table shows small models designed for on-device deployments, primarily with sub-3B variants, sorted by year. For models with larger total parameter counts, active or effective sizes are labeled explicitly.
+The following table shows small models designed for on-device deployments, primarily with sub-3B variants, sorted by year, and within each year by release date, latest first. For models with larger total parameter counts, active or effective sizes are labeled explicitly.
 
 | Name   | Year | Sizes               | Primary Group/Affiliation                               | Publication                                 | Code Repository                                  | HF Repository                                             |
 | ---    | --- | ---                | ---                                             | ---                                           | ---                                              | ---                                                       |
@@ -37,28 +37,32 @@ The following table shows small models designed for on-device deployments, prima
 | MobileLLM-R2 | 2026 | 2.5B | Meta | [paper](https://arxiv.org/abs/2611.39870), [website](https://facebookresearch.github.io/MobileLLM/R2/) | - | [huggingface](https://huggingface.co/facebook/MobileLLM-R2-2.5B) |
 | Olmicro | 2026 | 275M, 450M, 810M, 1.4B, 2.7B | AllenAI | [paper](https://allenai.org/papers/olmicro), [blog](https://huggingface.co/blog/allenai/olmicro) | [code](https://github.com/allenai/olmicro) | [huggingface](https://huggingface.co/collections/allenai/olmicro) |
 | Triolet | 2026 | 1.7B (ternary, 1.58-bit) | LISN, Université Paris-Saclay | [website](https://triolet.pages.lisn.upsaclay.fr/triolet-en.html) | - | [huggingface](https://huggingface.co/Zual/Triolet-1.7B) |
+| Aion 1.0 Instruct | 2026 | 2.3B | Microsoft | [blog](https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/) | [code](https://github.com/microsoft/Aion-Instruct-Preview-Sample) | [huggingface](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B) |
 | LFM3 | 2026 | 1.7B (base/text), 2B (vision, audio, omni, decision) | Liquid AI | [blog](https://www.liquid.ai/blog/lfm3) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm3) |
+| MiniCPM5 | 2026 | 1B, 2B | OpenBMB | - | [code](https://github.com/OpenBMB/MiniCPM) | [huggingface](https://huggingface.co/openbmb/MiniCPM5-2B) |
 | MobileMoE | 2026 | 0.3B, 0.5B, 0.9B active (1.3B, 2.8B, 5.3B total) | Meta AI | [paper](https://arxiv.org/abs/2605.27358) | - | - |
-| Gemma 4 | 2026 | E2B, E4B, 26B | Google DeepMind | [website](https://deepmind.google/models/gemma/gemma-4/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/collections/google/gemma-4) |
-| LFM2.5 | 2026 | 350M, 1.2B, 1.5B, 1.6B, 2.6B | Liquid AI | [website](https://www.liquid.ai/blog/introducing-lfm2-5-the-next-generation-of-on-device-ai), [LFM2.5-2.6B blog](https://www.liquid.ai/blog/lfm2-5-2-6b) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm25) |
-| MobileLLM-Flash | 2026 | 350M, 650M, 1.4B | Meta | [paper](https://arxiv.org/abs/2603.15954) | - | - |
 | Apertus Mini | 2026 | 0.5B, 1.5B, 4B | Swiss AI (EPFL, ETH Zurich, CSCS) | [paper](https://arxiv.org/abs/2509.14233) | [code](https://github.com/swiss-ai/apertus-tech-report) | [huggingface](https://huggingface.co/collections/swiss-ai/apertus-mini) |
+| Gemma 4 | 2026 | E2B, E4B, 26B | Google DeepMind | [website](https://deepmind.google/models/gemma/gemma-4/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/collections/google/gemma-4) |
+| MobileLLM-Flash | 2026 | 350M, 650M, 1.4B | Meta | [paper](https://arxiv.org/abs/2603.15954) | - | - |
 | Qwen-3.5 | 2026 | 0.8B, 2B, ... | Qwen Team | [blog](https://qwen.ai/blog?id=qwen3.5) | [code](https://github.com/QwenLM/Qwen3.5) | [huggingface](https://huggingface.co/collections/Qwen/qwen35) |
+| LFM2.5 | 2026 | 350M, 1.2B, 1.5B, 1.6B, 2.6B | Liquid AI | [website](https://www.liquid.ai/blog/introducing-lfm2-5-the-next-generation-of-on-device-ai), [LFM2.5-2.6B blog](https://www.liquid.ai/blog/lfm2-5-2-6b) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm25) |
 | **2025** | | | | | | |
 | FunctionGemma | 2025 | 270M | Google DeepMind | [blog](https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/) | - | [huggingface](https://huggingface.co/google/functiongemma-270m-it) |
-| LFM2 | 2025 | 350M, 700M, 1.2B, 2.6B, 8.3B (1.5B active) | Liquid AI | [paper](https://arxiv.org/abs/2511.23404), [website](https://www.liquid.ai/research/lfm2-technical-report) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm2) |
-| Granite 4.0 Nano | 2025 | 350M, 1B (dense and hybrid variants) | IBM | [website](https://www.ibm.com/granite/docs/models/granite4-0) | - | [huggingface](https://huggingface.co/collections/ibm-granite/granite-40-nano-language-models) |
-| Qwen3-VL | 2025 | 2B | Qwen Team | [paper](https://arxiv.org/abs/2511.21631) | [code](https://github.com/QwenLM/Qwen3-VL) | [huggingface](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) |
-| MobileLLM-R1.5 | 2025 | 140M, 360M, 950M | Meta | [paper](https://arxiv.org/abs/2509.24945) | [code](https://github.com/facebookresearch/MobileLLM-R1) | [huggingface](https://huggingface.co/facebook/MobileLLM-R1.5-950M) |
+| Ministral 3 | 2025 | 3B | Mistral AI | [paper](https://arxiv.org/abs/2601.08584) | - | [huggingface](https://huggingface.co/collections/mistralai/ministral-3) |
 | Nemotron-Flash | 2025 | 1B, 3B | Nvidia | [paper](https://arxiv.org/abs/2511.18890), [NeurIPS'25](https://neurips.cc/virtual/2025/poster/118640) | - | [huggingface](https://huggingface.co/nvidia/Nemotron-Flash-3B-Instruct) |
+| MobileLLM-R1.5 | 2025 | 140M, 360M, 950M | Meta | [paper](https://arxiv.org/abs/2509.24945) | [code](https://github.com/facebookresearch/MobileLLM-R1) | [huggingface](https://huggingface.co/facebook/MobileLLM-R1.5-950M) |
+| Granite 4.0 Nano | 2025 | 350M, 1B (dense and hybrid variants) | IBM | [website](https://www.ibm.com/granite/docs/models/granite4-0) | - | [huggingface](https://huggingface.co/collections/ibm-granite/granite-40-nano-language-models) |
 | MobileLLM-Pro | 2025 | 1B | Meta | [paper](https://arxiv.org/abs/2511.06719) | - | [huggingface](https://huggingface.co/facebook/MobileLLM-Pro) |
+| Qwen3-VL | 2025 | 2B | Qwen Team | [paper](https://arxiv.org/abs/2511.21631) | [code](https://github.com/QwenLM/Qwen3-VL) | [huggingface](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) |
 | MobileLLM-R1 | 2025 | 140M, 360M, 950M | Meta | [paper](https://arxiv.org/abs/2509.24945) | [code](https://github.com/facebookresearch/MobileLLM-R1) | [huggingface](https://huggingface.co/facebook/MobileLLM-R1-950M) |
+| LFM2 | 2025 | 350M, 700M, 1.2B, 2.6B, 8.3B (1.5B active) | Liquid AI | [paper](https://arxiv.org/abs/2511.23404), [website](https://www.liquid.ai/research/lfm2-technical-report) | - | [huggingface](https://huggingface.co/collections/LiquidAI/lfm2) |
 | SmolLM3 | 2025 | 3B | HuggingFace | [blog](https://huggingface.co/blog/smollm3) | [code](https://github.com/huggingface/transformers/tree/main/src/transformers/models/smollm3) | [huggingface](https://huggingface.co/HuggingFaceTB/SmolLM3-3B-Base) |
 | Gemma 3n | 2025 | E2B effective (5B total), E4B effective (8B total) | Google DeepMind | [developer guide](https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/) | - | [huggingface](https://huggingface.co/google/gemma-3n-E2B-it) |
 | Falcon-H1 | 2025 | 0.5B, 1.5B, 1.5B-Deep, ... | Technology Innovation Institute | [paper](https://arxiv.org/abs/2507.22448) | - | [huggingface](https://huggingface.co/collections/tiiuae/falcon-h1) |
 | Falcon-Edge | 2025 | 1B, 3B (1.58-bit) | Technology Innovation Institute | [blog](https://huggingface.co/blog/tiiuae/falcon-edge) | [code](https://github.com/tiiuae/onebitllms) | [huggingface](https://huggingface.co/collections/tiiuae/falcon-edge-series) |
-| Gemma 3 | 2025 | 270M, 1B, 4B, ... | Google DeepMind | [paper](https://storage.googleapis.com/deepmind-media/gemma/Gemma3Report.pdf), [270M blog](https://developers.googleblog.com/introducing-gemma-3-270m/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/google/gemma-3-270m-it) |
+| Phi-4-Mini-Reasoning | 2025 | 3.8B | Microsoft | [paper](https://arxiv.org/abs/2504.21233) | - | [huggingface](https://huggingface.co/microsoft/Phi-4-mini-reasoning) |
 | Qwen-3 | 2025 | 0.6B, 1.7B, ... | Qwen Team | [paper](https://arxiv.org/abs/2505.09388) | [code](https://github.com/QwenLM/Qwen3) | [huggingface](https://huggingface.co/Qwen/Qwen3-1.7B) |
+| Gemma 3 | 2025 | 270M, 1B, 4B, ... | Google DeepMind | [paper](https://storage.googleapis.com/deepmind-media/gemma/Gemma3Report.pdf), [270M blog](https://developers.googleblog.com/introducing-gemma-3-270m/) | [code](https://github.com/google/gemma_pytorch) | [huggingface](https://huggingface.co/google/gemma-3-270m-it) |
 | SmolVLM2 | 2025 | 256M, 500M, 2.2B | Hugging Face | [blog](https://huggingface.co/blog/smolvlm2) | [code](https://github.com/huggingface/smollm/tree/main/vision/smolvlm2) | [huggingface](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) |
 | Pareto-Q | 2025 | 125M, 350M, 600M, 1B, 1.5B, 3B | Meta | [paper](https://arxiv.org/abs/2502.02631) | [code](https://github.com/facebookresearch/ParetoQ) | [huggingface](https://huggingface.co/facebook/MobileLLM-ParetoQ-1.5B-1.58-bit) |
 | **2024** | | | | | | |
@@ -296,6 +300,24 @@ This section focuses on techniques and optimisations that target mobile-specific
 
 #### 2026
 
+- MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs
+  <br>*Vinnam Kim, Seong Hoon Seo, Junhan Kim, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.26976)
+- **[ASPLOS'27]** BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs
+  <br>*Hangyu Zheng, Zhihao Shu, Kunxiong Zhu, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.00547)
+- TileWeave: Heterogeneous Tiling for Sparse Prefill on Mobile SoCs
+  <br>*Wentao Ni, Hong Cai, Mingu Lee, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.00408)
+- Learning to Ask: Information Acquisition for SLM-LLM Collaboration, under a budget
+  <br>*Yongjun Kim, Xiaoxiao Li, Jaeho Lee*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01236)
+- **[EMNLP'26]** Micro Language Models Enable Instant Responses
+  <br>*Wen Cheng, Tuochao Chen, Karim Helwani, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.19642)
+- **[CVPR'26]** Don't Waste Bits! Adaptive KV-Cache Quantization for Lightweight On-Device LLMs
+  <br>*Sayed Pedram Haeri Boroujeni, Niloufar Mehrabi, Patrick Woods, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.04722) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/SayedPedramHaeri/Dont-Waste-Bits)
 - **[MobiCom'26]** LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference
   <br>*Renyuan Liu, Yuyang Leng, Kaiyan Liu, et al.*
   <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.03079)
@@ -420,6 +442,9 @@ This section refers to multimodal LLMs, which integrate vision or other modaliti
 
 #### 2026
 
+- WePM: Hierarchical Conflict Reconciliation for Unified MLLMs
+  <br>*Zhiqiang Yuan, Qiwei Yan, Liwei Yang, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.27365) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Tencent/WePocketModel)
 - **[MobiSys'26]** VLMCache: Efficient On-Device Vision-Language Model Inference
   <br>*Yinyuan Zhang, Daliang Xu, Zhiyang Chen, et al.*
   <br>[![DOI](https://img.shields.io/badge/Publication-DOI-555555?logo=doi&logoColor=white)](https://doi.org/10.1145/3745756.3809243)
@@ -500,6 +525,12 @@ This section refers to papers attempting to train/fine-tune LLMs on device, in a
 
 ### 2026
 
+- Mobile AI Factory: Building Specialized Language Models for Your Mobile Device
+  <br>*Evan Li, Krishna Deshpande, Wen Cheng, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.13509) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/evanly-gh/SLM_Factory)
+- MobileSpec: Training Specialist LLMs on Your Phone: Forward-Only Optimization via Block-Spectral Coordinates
+  <br>*Liyan Tan, Yequan Zhao, Ziyue Liu, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.04797)
 - **[MobiCom'26, accepted]** Prism: Efficient Zeroth-Order Fine-Tuning for On-Device LLMs
   <br>*Yongjian Fu, Wenyu Qi, Yizhe Zhao, et al.*
   <br>[![Conference](https://img.shields.io/badge/Conference-Program-1f6feb?logo=readme&logoColor=white)](https://www.sigmobile.org/mobicom/2026/accepted_papers_schedule.html)
