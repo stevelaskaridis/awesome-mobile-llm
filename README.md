@@ -2,7 +2,7 @@
 
 > A curated list of LLMs and related studies targeted at mobile and embedded hardware
 
-Last update: 2nd December 2026
+Last update: 3rd December 2026
 
 If your publication/work is not included - and you think it should - please open an issue or reach out directly to [@stevelaskaridis](https://github.com/stevelaskaridis).
 
@@ -34,6 +34,7 @@ The following table shows small models designed for on-device deployments, prima
 | Name   | Year | Sizes               | Primary Group/Affiliation                               | Publication                                 | Code Repository                                  | HF Repository                                             |
 | ---    | --- | ---                | ---                                             | ---                                           | ---                                              | ---                                                       |
 | **2026** | | | | | | |
+| VisionPsy2 | 2026 | 490M, 850M | Tether AI Research | [blog](https://huggingface.co/blog/qvac/visionpsy2-blog) | [code](https://github.com/tether-ai-research/qvac-visionpsy2) | [huggingface](https://huggingface.co/qvac/VisionPsy2-850M) |
 | MobileLLM-R2 | 2026 | 2.5B | Meta | [paper](https://arxiv.org/abs/2611.39870), [website](https://facebookresearch.github.io/MobileLLM/R2/) | - | [huggingface](https://huggingface.co/facebook/MobileLLM-R2-2.5B) |
 | Olmicro | 2026 | 275M, 450M, 810M, 1.4B, 2.7B | AllenAI | [paper](https://allenai.org/papers/olmicro), [blog](https://huggingface.co/blog/allenai/olmicro) | [code](https://github.com/allenai/olmicro) | [huggingface](https://huggingface.co/collections/allenai/olmicro) |
 | Triolet | 2026 | 1.7B (ternary, 1.58-bit) | LISN, Université Paris-Saclay | [website](https://triolet.pages.lisn.upsaclay.fr/triolet-en.html) | - | [huggingface](https://huggingface.co/Zual/Triolet-1.7B) |
