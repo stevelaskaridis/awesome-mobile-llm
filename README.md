@@ -680,6 +680,7 @@ This section includes paper that are mobile-related, but not necessarily run on 
 
 * [ExoLabs Benchmarks](https://benchmarks.exolabs.net/)
 * [Qualcomm AI Hub](https://aihub.qualcomm.com/mobile/models)
+* [Neykosa Galaxy A05s llama.cpp benchmark (FTL)](https://huggingface.co/datasets/neykosa/phone-llamacpp-bench)
 
 ## Leaderboards
 
