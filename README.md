@@ -136,6 +136,7 @@ These frameworks are primarily used to run models directly on-device, inside mob
     - [dusty-nv's llama.cpp](https://github.com/dusty-nv/jetson-containers/tree/master/packages/llm/llama_cpp): Containers for Jetson deployment of llama.cpp
     - [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM): Open-source React Native app for on-device LLM chat, vision models (SmolVLM, LLaVA), and Stable Diffusion image generation on iOS & Android.
     - [Airgap](https://github.com/xmpuspus/airgap): Open-source React Native framework for on-device, offline-first customer support chatbots. Runs Gemma 4 E2B locally via llama.rn. Seven industry templates (telco, retail, healthcare, banking, education, insurance, airlines) ship in the repo.
+    - [littlebit-runtime](https://github.com/GritHat/littlebit-runtime): Runtime for models compressed with LittleBit (0.1 to 1 bit per weight): adds LittleBit layers to llama.cpp, with scripts to build it for Android and a minimal Wear OS app. Qwen3-8B at 0.55 bits per weight (a 1.43 GB file) runs at about 9 tokens/s on an Android phone. Early: tested on x86-64 CPUs, one phone and one watch.
 - [MLC-LLM](https://github.com/mlc-ai/mlc-llm): MLC LLM is a machine learning compiler and high-performance deployment engine for large language models. Supports various platforms and build on top of TVM.
     - [Android App](https://llm.mlc.ai/#android): MLC Android app
     - [iOS App](https://llm.mlc.ai/#ios): MLC iOS app
