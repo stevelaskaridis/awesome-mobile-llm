@@ -2,7 +2,7 @@
 
 > A curated list of LLMs and related studies targeted at mobile and embedded hardware
 
-Last update: 2nd December 2026
+Last update: 18th December 2026
 
 If your publication/work is not included - and you think it should - please open an issue or reach out directly to [@stevelaskaridis](https://github.com/stevelaskaridis).
 
@@ -300,6 +300,9 @@ This section focuses on techniques and optimisations that target mobile-specific
 
 #### 2026
 
+- BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents
+  <br>*Chihun Choi, Jungyoon Shin, Hyosu Kim, Sunjae Lee, Sangeun Oh*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.26032)
 - MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs
   <br>*Vinnam Kim, Seong Hoon Seo, Junhan Kim, et al.*
   <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.26976)
@@ -442,6 +445,9 @@ This section refers to multimodal LLMs, which integrate vision or other modaliti
 
 #### 2026
 
+- Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones
+  <br>*Hailong Zou, Kaiwen Lin, Maoliang Li, et al.*
+  <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.21977) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Hailong-Zou/llama.cpp-omni-smartphone)
 - WePM: Hierarchical Conflict Reconciliation for Unified MLLMs
   <br>*Zhiqiang Yuan, Qiwei Yan, Liwei Yang, et al.*
   <br>[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.27365) [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Tencent/WePocketModel)
