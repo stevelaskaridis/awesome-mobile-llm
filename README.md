@@ -161,6 +161,8 @@ These frameworks are primarily used to run models directly on-device, inside mob
 - [HuggingSnap](https://github.com/huggingface/HuggingSnap): HuggingSnap is an iOS app that lets users quickly learn more about the places and objects around them. HuggingSnap runs SmolVLM2, a compact open multimodal model that accepts arbitrary sequences of image, videos, and text inputs to produce text outputs.
 - [Flower Intelligence](https://flower.ai/docs/intelligence/): Flower Intelligence is a cross-platform inference library that lets users seamlessly interact with Large-Language Models both locally and remotely in a secure and private way. The library was created by the Flower Labs team. It supports TypeScript, JavaScript and Swift backends.
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime): Cross-platform inference and training engine for ONNX models, with a Mobile package and execution providers (NNAPI, Core ML, XNNPACK, QNN) for on-device deployment on Android and iOS. See the [Mobile deployment guide](https://onnxruntime.ai/docs/tutorials/mobile/).
+- [adreno-llms](https://github.com/a8nova/adreno-llms): C++/OpenCL inference for Qualcomm Adreno phone GPUs: LLMs, VLMs, speech to text, text to speech and music generation, running fully on-device on Android. Apache 2.0.
+    - [Edgi](https://play.google.com/store/apps/details?id=com.edgi.app&utm_source=awesome_mobile_llm&utm_medium=github&utm_campaign=on_device_frameworks): Free Android app (Google Play) that runs the adreno-llms model catalog offline: chat, photo questions, speech to text, text to speech, music, speech translation and voice cloning.
 
 #### Local Network Model Serving
 
