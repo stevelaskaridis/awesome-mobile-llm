@@ -177,6 +177,7 @@ These frameworks are primarily used to host models on a laptop, desktop, or work
 - [Locally AI](https://locallyai.app/): Native Apple-platform app for running AI models fully offline on iPhone, iPad, and Mac, optimized for Apple Silicon and on-device privacy.
 - [vLLM](https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html): High-throughput inference and serving engine that can expose OpenAI-compatible local APIs, better suited to stronger desktops and workstations.
 - [SGLang](https://docs.sglang.io/get_started/install.html): High-performance model serving framework for local and distributed deployments, designed for low-latency and high-throughput inference.
+    - [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang): CUDA add-on that replays accepted DFlash2 draft prefixes for hybrid recurrent models. On a Jetson Thor serving Qwen3.8-27B NVFP4, the [matched four-request run](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md) moved from 81.24 to 91.48 aggregate output tok/s, with 20/20 exact greedy outputs.
 
 
 ### Papers
