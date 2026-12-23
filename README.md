@@ -164,6 +164,7 @@ These frameworks are primarily used to run models directly on-device, inside mob
 - [Flower Intelligence](https://flower.ai/docs/intelligence/): Flower Intelligence is a cross-platform inference library that lets users seamlessly interact with Large-Language Models both locally and remotely in a secure and private way. The library was created by the Flower Labs team. It supports TypeScript, JavaScript and Swift backends.
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime): Cross-platform inference and training engine for ONNX models, with a Mobile package and execution providers (NNAPI, Core ML, XNNPACK, QNN) for on-device deployment on Android and iOS. See the [Mobile deployment guide](https://onnxruntime.ai/docs/tutorials/mobile/).
 - [adreno-llms](https://github.com/a8nova/adreno-llms): C++/OpenCL inference for Qualcomm Adreno phone GPUs: LLMs, VLMs, speech to text, text to speech and music generation, running fully on-device on Android. Apache 2.0.
+- [Alunan (`yue2-npu-android-alunan`)](https://github.com/skipday-io/yue2-npu-android-alunan): On-device Android text-to-music inference engine and Jetpack Compose studio running YuE2-3B (AR, Cond KV, NAR, and Audio VAE) end-to-end on Qualcomm Hexagon NPU (`ggml-hexagon` with custom `HTP_OP_UNARY_SIN`), Vulkan GPU, and ARM64 CPU via GGML/`llama.cpp`. MIT (engine/app).
 
 #### Local Network Model Serving
 
